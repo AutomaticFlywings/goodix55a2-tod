@@ -1,0 +1,23 @@
+# build output (also holds bench templates in build/prints/)
+/build/
+/builddir/
+
+# secrets and device-unique data: NEVER commit
+proto/logs/
+proto/out/
+psk.hex
+*.psk
+psk_sealed.bin
+probe-*.json
+export-psk.log
+
+# biometric data
+*.fpt
+*.npy
+*.pgm
+*.u16
+dump/
+
+# python
+__pycache__/
+*.pyc
