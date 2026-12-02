@@ -1,0 +1,2 @@
+option('m3_dataset', type: 'string', value: '',
+       description: 'Directory with a private M3 capture set for the SIGFM regression test')

@@ -1,0 +1,2 @@
+# Debug udev rule for Goodix 27c6:55a2 (non-root prototyping)
+SUBSYSTEM=="usb", ATTRS{idVendor}=="27c6", ATTRS{idProduct}=="55a2", MODE="0660", TAG+="uaccess"
